@@ -55,3 +55,13 @@ Bu form gerçek müsaitlik takibi yapmaz; aynı saate iki talep gelebilir ve ona
 ## Fotoğraflar
 
 Şablondaki fotoğraflar Unsplash'ten alınmıştır ve temsilîdir.
+
+## Lisans
+
+Bu şablon bilinçli olarak açık kaynak lisansıyla dağıtılmıyor. **Tüm hakları saklıdır** (© 2026 İsa Ergişi).
+
+Kod herkese açık olarak incelenebilir. Ama yazılı izin olmadan kopyalanamaz, değiştirilemez, kendi siteniz ya da bir müşteriniz için kullanılamaz, satılamaz ve dağıtılamaz. GitHub'ın kullanım koşulları gereği depo GitHub üzerinde görüntülenebilir ve fork'lanabilir, ama bu başka bir kullanım hakkı vermez.
+
+Şablonu kullanmak ya da satın almak için depo sahibiyle iletişime geçin.
+
+Fotoğraflar bu hakların kapsamında değildir. Onlar [Unsplash Lisansı](https://unsplash.com/license) ile kullanılıyor.
